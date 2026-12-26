@@ -1,5 +1,24 @@
 # Blueprint Aplikasi ERP Penjualan, Pembelian, dan Produksi
 
+## 📥 Unduhan
+
+### Versi Terbaru — v1.0.0
+
+| Platform | File | Ukuran | Unduhan |
+|---|---|---|---|
+| Windows | `GSP-ERP.exe` | 14 MB | [⬇️ Download GSP-ERP.exe](https://github.com/kenediperes1998/GSP-Software/releases/download/v1.0.0/GSP-ERP.exe) |
+
+> ⚠️ **Catatan:** Aplikasi ini dibuild untuk Windows.
+
+### 📖 Dokumentasi
+
+- 📁 [Dokumentasi Lengkap](Dokumentasi/)
+- 📄 [README](readme.md)
+
+### 🏷️ Riwayat Rilis
+
+Semua versi rilis tersedia di halaman [Releases](https://github.com/kenediperes1998/GSP-Software/releases).
+
 ## 1. Tujuan dan batas spesifikasi
 
 Dokumen ini merangkum rancangan aplikasi ERP berdasarkan gambar antarmuka yang tersedia. Sistem yang terlihat adalah aplikasi desktop operasional PT Global Sejahtera Polymer, dengan menu **Master**, **Transaction**, **Report**, dan **General Ledger**. Fokus bisnisnya meliputi data barang dan mitra, pembelian, penjualan, persediaan, produksi, piutang, utang, serta kas/bank.
