@@ -40,3 +40,5 @@ Thumbs.db
 .idea/
 .vscode/
 *.swp
+# ===== Binaries (gunakan GitHub Releases, bukan commit) =====
+*.exe
