@@ -1,0 +1,42 @@
+# ===== Environment & secrets =====
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.log
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+
+# ===== Testing & linting cache =====
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# ===== Database & build =====
+*.db
+dist/
+build/
+
+# ===== Code dumps (redundant, bisa berisi data sensitif) =====
+codebase_*.txt
+
+# ===== Media / rekaman =====
+Bandicam/
+
+# ===== OS & editor =====
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

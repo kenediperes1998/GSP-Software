@@ -1,0 +1,8 @@
+{
+  "language": "Indonesia",
+  "theme": "blue",
+  "appearance": "Light",
+  "db_backend": "sqlite",
+  "db_sqlite_path": "/home/nitesane98/GSP/gsp_erp.db",
+  "font_scale": 0.95
+}
